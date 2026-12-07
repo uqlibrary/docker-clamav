@@ -1,5 +1,5 @@
 
-FROM clamav/clamav:1.4.6
+FROM clamav/clamav:1.4.7
 
 RUN \
     # Upgrade
